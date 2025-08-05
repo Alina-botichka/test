@@ -1,5 +1,3 @@
-# Hello, world!
+# Привет! 
 
-I study in Netology
-
-5.08.25
+## New title
